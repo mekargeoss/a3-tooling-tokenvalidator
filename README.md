@@ -8,6 +8,10 @@ The tool makes standard claim validation (`iss`, `exp`) as well as some optional
   * `aud`
   * `scope`
 
+## Intended Use
+
+This project is licensed independently of Mekarge A3 under the MIT License. See the LICENSE file for details.
+
 ## Requirements
 
 * Python 3.x
